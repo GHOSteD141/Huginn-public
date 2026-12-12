@@ -1,0 +1,148 @@
+{
+ "id": "6000000001596609",
+ "name": "Senior Executive - RBP",
+ "uuid": "7ac2eaa5-1f75-4dcb-b2d3-bb556bc303c0",
+ "jobId": "0843846f-6295-4b5e-a1c1-9151283e4bb5",
+ "jobAdId": "08952ac6-86a6-4290-94bd-b287b5adb79a",
+ "defaultJobAd": true,
+ "refNumber": "REF1708S",
+ "company": {
+  "name": "SWIGGY",
+  "identifier": "SWIGGY"
+ },
+ "location": {
+  "city": "Mangaluru",
+  "region": "KA",
+  "country": "in",
+  "remote": false,
+  "hybrid": false,
+  "latitude": "12.8854777",
+  "longitude": "74.8388112",
+  "fullLocation": "Mangaluru, KA, India"
+ },
+ "customField": [
+  {
+   "fieldId": "6a38e3343a9cfc83b40cca20",
+   "fieldLabel": "Job Family",
+   "valueId": "21249350",
+   "valueLabel": "Operations (Instamart)"
+  },
+  {
+   "fieldId": "6a38e33b7b24703227946ab9",
+   "fieldLabel": "Employment Type",
+   "valueId": "6092",
+   "valueLabel": "Permanent"
+  },
+  {
+   "fieldId": "6a38e34e3a9cfc83b40cca24",
+   "fieldLabel": "Team",
+   "valueId": "1649701",
+   "valueLabel": "City POD Operations"
+  },
+  {
+   "fieldId": "COUNTRY",
+   "fieldLabel": "Country/Region",
+   "valueId": "in",
+   "valueLabel": "India"
+  },
+  {
+   "fieldId": "6a38e3473a9cfc83b40cca22",
+   "fieldLabel": "BusinessUnit",
+   "valueId": "1536084",
+   "valueLabel": "Instamart"
+  },
+  {
+   "fieldId": "6a38e3377b24703227946ab8",
+   "fieldLabel": "Job Code",
+   "valueId": "21275012",
+   "valueLabel": "Senior Executive - RBP"
+  },
+  {
+   "fieldId": "6ad08f513f9766a3ec4a0a2d",
+   "fieldLabel": "Work Mandate",
+   "valueId": "40083",
+   "valueLabel": "Work from Office - 5 Days"
+  },
+  {
+   "fieldId": "6a33c419e54dfa765b16df1f",
+   "fieldLabel": "Brands",
+   "valueId": "fb6743e6-69c8-4ec7-8d0a-e8bdaa3c329b",
+   "valueLabel": "Swiggy Networks"
+  },
+  {
+   "fieldId": "6a38e3447b24703227946abb",
+   "fieldLabel": "LegalEntity",
+   "valueId": "1465201",
+   "valueLabel": "Swiggy Networks Private Limited"
+  },
+  {
+   "fieldId": "6a38e3527b24703227946abc",
+   "fieldLabel": "Location",
+   "valueId": "1862",
+   "valueLabel": "Attavar"
+  },
+  {
+   "fieldId": "6a38e3417b24703227946aba",
+   "fieldLabel": "Grade",
+   "valueId": "583",
+   "valueLabel": "4"
+  },
+  {
+   "fieldId": "6a38e34a3a9cfc83b40cca23",
+   "fieldLabel": "Department.",
+   "valueId": "1645020",
+   "valueLabel": "Supply Chain & Operations"
+  }
+ ],
+ "releasedDate": "2026-11-21T17:36:25.370Z",
+ "creator": {
+  "name": "",
+  "avatarUrl": ""
+ },
+ "postingUrl": "https://jobs.smartrecruiters.com/SWIGGY/6000000001596609-senior-executive-rbp",
+ "applyUrl": "https://jobs.smartrecruiters.com/SWIGGY/6000000001596609-senior-executive-rbp?oga=true",
+ "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/SWIGGY/publication/7ac2eaa5-1f75-4dcb-b2d3-bb556bc303c0?dcr_ci=SWIGGY",
+ "jobAd": {
+  "sections": {
+   "companyDescription": {
+    "title": "Company Description",
+    "text": "<p><strong>About Swiggy Instamart :&#xa0;</strong><br>\nSwiggy Instamart is India’s pioneering quick-commerce platform, redefining convenient grocery shopping<br>\nacross the nation. Operating through a vast network of over 1,200+ dark stores and high-capacity<br>\nmegapods across 100+ cities, Instamart delivers an extensive selection of 30,000+ items in just 10 to 15<br>\nminutes. Powered by Swiggy's proprietary fulfillment technology and dedicated delivery fleet, Instamart<br>\nis on a mission to build the future of convenience retail by making everyday shopping instant, seamless,<br>\nand delightful.</p>"
+   },
+   "jobDescription": {
+    "title": "Job Description",
+    "text": "<p><strong>Senior Executive - RBP ( Store Manager)</strong></p><p><strong>About Swiggy Instamart</strong></p><p>Swiggy Instamart is India’s pioneering quick-commerce platform, redefining convenient grocery shopping across the nation. Operating through a vast network of over 1,200+ dark stores and high-capacity megapods across 100+ cities, Instamart delivers an extensive selection of 30,000+ items in just 10 to 15 minutes. Powered by Swiggy's proprietary fulfillment technology and dedicated delivery fleet, Instamart is on a mission to build the future of convenience retail by making everyday shopping instant, seamless, and delightful.&#xa0;</p><p><strong>Role Overview</strong></p><p>As a Store Manager (Senior Executive – RBP), you will take full operational ownership of dark store performance, daily fulfillment workflows, and team management. You will turn raw operational metrics into smooth daily execution, maintaining high service SLAs, store hygiene, and an exceptional customer experience.</p><p><strong>Key Responsibilities</strong></p><ul><li><p>Operational Discipline &amp; SLA Management Manage end-to-end inbound, picking, packing, and outbound fulfillment workflows while strictly adhering to SOPs. You will continuously track real-time store metrics to spot bottlenecks early, optimize labor and packaging resources, and ensure fast order turnaround.</p></li><li><p>Customer Experience &amp; Dark Store Quality Maintain high service quality by ensuring accurate packing, zero order damage, and strong speed perception. You will conduct routine pod audits covering cleanliness, food safety, and overall dark store hygiene, using continuous feedback to elevate customer metrics.</p></li><li><p>Team Leadership &amp; Demand Planning Guide, coach, and motivate store executives during regular shifts and demand surges. You will analyze volume trends during peak seasons or holidays, adjust shift allocation accordingly, and train staff on SOP changes and safety protocols to protect service quality under pressure.</p></li><li><p>Hiring &amp; Team Building Participate actively in sourcing, interviewing, and onboarding high-quality store associates and support staff to ensure optimal headcount and seamless scaling during growth.</p></li><li><p>Coaching, Engagement &amp; Performance Management Conduct deep-dive performance assessments to identify root causes of underperformance within the team. Drive structured coaching, continuous feedback, team engagement initiatives, and empathetic motivation to lift poor performers and maintain high team morale.</p></li><li><p>Rostering &amp; Resource Scheduling Design and manage accurate shift rosters, balancing peak-hour coverage, absenteeism buffer, shift rotations, and labor cost optimization to ensure zero floor disruptions.</p></li><li><p>Central SOP Execution Drive zero-tolerance compliance with centrally issued Standard Operating Procedures (SOPs) across inventory handling, picking, packing, and safety protocols. Kaizen &amp; Continuous Improvement Foster a culture of continuous improvement (Kaizen) on the dark store floor by identifying incremental operational waste, removing process friction, and driving floor-level workflow innovations.</p></li><li><p>Customer Obsession Champion a customer-first mindset across all store operations, ensuring zero compromise on item freshness, packaging integrity, and customer satisfaction metrics.</p></li><li><p>Data Analytics &amp; Dashboard Management Leverage live operational dashboards, tool metrics, and historical data to track performance trends, diagnose workflow failures, and make real-time data-driven decisions.</p></li><li><p>Fast Order Turnaround &amp; OTIF (On-Time In-Full) Drive hyper-fast order processing without sacrificing accuracy, taking end-to-end accountability for achieving high On-Time In-Full (OTIF) delivery metrics with zero damaged or missing items.</p></li></ul><p><strong>Key Competencies</strong></p><ul><li><p>Operational &amp; Analytical Mastery: Deep understanding of dark store workflows and SLA management, paired with the ability to interpret dashboard data to solve root-cause fulfillment issues.</p></li><li><p>Leadership &amp; Agility: Strong team coaching, conflict resolution, and the flexibility to adapt workflows seamlessly during high-volume spikes or sudden operational changes.</p></li><li><p>Quality Focus &amp; Integrity: Unwavering focus on hygiene, packing accuracy, and store safety, backed by high standards of personal ethics and operational accountability.</p></li><li><p>Customer Obsession &amp; OTIF Excellence: Relentless dedication to order accuracy, speed, and overall customer satisfaction through disciplined central SOP execution and Kaizen initiatives.</p></li><li><p>People Management &amp; Talent Development: Expertise in hiring, effective rostering, structured coaching, and motivating team members to consistently meet floor expectations.</p></li></ul><p><strong>Benefits &amp; Perks</strong></p><ul><li>Monthly Performance Incentives | Medical Benefits | Fast-Track Career Growth within Swiggy Operations</li></ul><p><br>\n<br>\n<strong>Benefits &amp; Perks :&#xa0;</strong><br>\nMonthly Performance Incentives | Medical Benefits | Fast-Track Career Growth within Swiggy Operations</p>"
+   },
+   "qualifications": {
+    "title": "Qualifications",
+    "text": "<p>Graduation Mandatory</p>"
+   },
+   "additionalInformation": {
+    "title": "Additional Information",
+    "text": "<p>NA</p><div sr-tagline=\"\"></div><p><strong>Visit our tech blogs to learn more about some the challenges we deal with:&#xa0;https://medium.com/swiggy-bytes</strong></p><p><strong>We are an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, colour, religion, sex, disability status, or any other characteristic protected by the law.</strong></p>"
+   }
+  }
+ },
+ "active": true,
+ "visibility": "PUBLIC",
+ "industry": {
+  "id": "internet",
+  "label": "Internet"
+ },
+ "function": {
+  "id": "supply_chain",
+  "label": "Supply Chain"
+ },
+ "experienceLevel": {
+  "id": "executive",
+  "label": "Executive"
+ },
+ "typeOfEmployment": {
+  "id": "permanent",
+  "label": "Full-time"
+ },
+ "language": {
+  "code": "en",
+  "label": "English",
+  "labelNative": "English (US)"
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "offset": 0,
+ "limit": 100,
+ "totalFound": 175,
+ "content": [
+  {
+   "id": "6000000001596609",
+   "name": "Senior Executive - RBP",
+   "uuid": "7ac2eaa5-1f75-4dcb-b2d3-bb556bc303c0",
+   "jobAdId": "08952ac6-86a6-4290-94bd-b287b5adb79a",
+   "defaultJobAd": true,
+   "refNumber": "REF1708S",
+   "company": {
+    "identifier": "SWIGGY",
+    "name": "SWIGGY"
+   },
+   "releasedDate": "2026-11-21T17:36:25.370Z",
+   "location": {
+    "city": "Mangaluru",
+    "region": "KA",
+    "country": "in",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "12.8854777",
+    "longitude": "74.8388112",
+    "fullLocation": "Mangaluru, KA, India"
+   },
+   "industry": {
+    "id": "internet",
+    "label": "Internet"
+   },
+   "department": {},
+   "function": {
+    "id": "supply_chain",
+    "label": "Supply Chain"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "id": "executive",
+    "label": "Executive"
+   },
+   "customField": [
+    {
+     "fieldId": "6a38e3343a9cfc83b40cca20",
+     "fieldLabel": "Job Family",
+     "valueId": "21249350",
+     "valueLabel": "Operations (Instamart)"
+    },
+    {
+     "fieldId": "6a38e33b7b24703227946ab9",
+     "fieldLabel": "Employment Type",
+     "valueId": "6092",
+     "valueLabel": "Permanent"
+    },
+    {
+     "fieldId": "6a38e34e3a9cfc83b40cca24",
+     "fieldLabel": "Team",
+     "valueId": "1649701",
+     "valueLabel": "City POD Operations"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "in",
+     "valueLabel": "India"
+    },
+    {
+     "fieldId": "6a38e3473a9cfc83b40cca22",
+     "fieldLabel": "BusinessUnit",
+     "valueId": "1536084",
+     "valueLabel": "Instamart"
+    },
+    {
+     "fieldId": "6a38e3377b24703227946ab8",
+     "fieldLabel": "Job Code",
+     "valueId": "21275012",
+     "valueLabel": "Senior Executive - RBP"
+    },
+    {
+     "fieldId": "6ad08f513f9766a3ec4a0a2d",
+     "fieldLabel": "Work Mandate",
+     "valueId": "40083",
+     "valueLabel": "Work from Office - 5 Days"
+    },
+    {
+     "fieldId": "6a33c419e54dfa765b16df1f",
+     "fieldLabel": "Brands",
+     "valueId": "fb6743e6-69c8-4ec7-8d0a-e8bdaa3c329b",
+     "valueLabel": "Swiggy Networks"
+    },
+    {
+     "fieldId": "6a38e3447b24703227946abb",
+     "fieldLabel": "LegalEntity",
+     "valueId": "1465201",
+     "valueLabel": "Swiggy Networks Private Limited"
+    },
+    {
+     "fieldId": "6a38e3527b24703227946abc",
+     "fieldLabel": "Location",
+     "valueId": "1862",
+     "valueLabel": "Attavar"
+    },
+    {
+     "fieldId": "6a38e3417b24703227946aba",
+     "fieldLabel": "Grade",
+     "valueId": "583",
+     "valueLabel": "4"
+    },
+    {
+     "fieldId": "6a38e34a3a9cfc83b40cca23",
+     "fieldLabel": "Department.",
+     "valueId": "1645020",
+     "valueLabel": "Supply Chain & Operations"
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001596609",
+   "language": {
+    "code": "en",
+    "label": "English",
+    "labelNative": "English (US)"
+   }
+  },
+  {
+   "id": "6000000001596606",
+   "name": "Senior Executive - RBP",
+   "uuid": "a80bff02-ffa9-4ad2-8c9e-6eb943895db8",
+   "jobAdId": "d796c9fb-c72b-4a9c-a98b-5e48e04cd11c",
+   "defaultJobAd": true,
+   "refNumber": "REF1711U",
+   "company": {
+    "identifier": "SWIGGY",
+    "name": "SWIGGY"
+   },
+   "releasedDate": "2026-11-21T17:33:15.791Z",
+   "location": {
+    "city": "Shivamogga",
+    "region": "KA",
+    "country": "in",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "13.9299299",
+    "longitude": "75.568101",
+    "fullLocation": "Shivamogga, KA, India"
+   },
+   "industry": {
+    "id": "internet",
+    "label": "Internet"
+   },
+   "department": {},
+   "function": {
+    "id": "supply_chain",
+    "label": "Supply Chain"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "id": "executive",
+    "label": "Executive"
+   },
+   "customField": [
+    {
+     "fieldId": "6a38e3343a9cfc83b40cca20",
+     "fieldLabel": "Job Family",
+     "valueId": "21249350",
+     "valueLabel": "Operations (Instamart)"
+    },
+    {
+     "fieldId": "6a38e33b7b24703227946ab9",
+     "fieldLabel": "Employment Type",
+     "valueId": "6092",
+     "valueLabel": "Permanent"
+    },
+    {
+     "fieldId": "6a38e34e3a9cfc83b40cca24",
+     "fieldLabel": "Team",
+     "valueId": "1649701",
+     "valueLabel": "City POD Operations"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "in",
+     "valueLabel": "India"
+    },
+    {
+     "fieldId": "6a38e3473a9cfc83b40cca22",
+     "fieldLabel": "BusinessUnit",
+     "valueId": "1536084",
+     "valueLabel": "Instamart"
+    },
+    {
+     "fieldId": "6a38e3377b24703227946ab8",
+     "fieldLabel": "Job Code",
+     "valueId": "21275012",
+     "valueLabel": "Senior Executive - RBP"
+    },
+    {
+     "fieldId": "6ad08f513f9766a3ec4a0a2d",
+     "fieldLabel": "Work Mandate",
+     "valueId": "40522",
+     "valueLabel": "Work from Office 6 days"
+    },
+    {
+     "fieldId": "6a33c419e54dfa765b16df1f",
+     "fieldLabel": "Brands",
+     "valueId": "fb6743e6-69c8-4ec7-8d0a-e8bdaa3c329b",
+     "valueLabel": "Swiggy Networks"
+    },
+    {
+     "fieldId": "6a38e3447b24703227946abb",
+     "fieldLabel": "LegalEntity",
+     "valueId": "1465201",
+     "valueLabel": "Swiggy Networks Private Limited"
+    },
+    {
+     "fieldId": "6a38e3527b24703227946abc",
+     "fieldLabel": "Location",
+     "valueId": "2660",
+     "valueLabel": "Kashipur"
+    },
+    {
+     "fieldId": "6a38e3417b24703227946aba",
+     "fieldLabel": "Grade",
+     "valueId": "583",
+     "valueLabel": "4"
+    },
+    {
+     "fieldId": "6a38e34a3a9cfc83b40cca23",
+     "fieldLabel": "Department.",
+     "valueId": "1645020",
+     "valueLabel": "Supply Chain & Operations"
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/swiggy/postings/6000000001596606",
+   "language": {
+    "code": "en",
+    "label": "English",
+    "labelNative": "English (US)"
+   }
+  }
+ ]
+}

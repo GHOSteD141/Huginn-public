@@ -1,0 +1,169 @@
+# Example rubric — a template, not a recommendation.
+#
+# COPY THIS FILE to `config/rubric.toml` and edit every `PATTERNS` list.
+# The values below are placeholders that demonstrate the SHAPE the engine
+# expects. They are deliberately generic and will not suit any real search.
+#
+# Read docs/WRITING-A-RUBRIC.md before changing anything.
+
+version = 1
+updated = "2000-01-01"          # set this to the date you edit
+
+# ---------------------------------------------------------------- weighting
+# Phrases that ADD to a listing's score. Multi-word phrases are matched as
+# substrings; single short tokens are matched on word boundaries, because
+# "ist" sits inside "Logistics" and "sem" inside "semantic".
+balance_signals = [
+  "remote",
+  "work from anywhere",
+]
+
+# Phrases that improve the fit when they describe the level you can hold.
+level_match = [
+  "junior",
+  "associate",
+  "entry level",
+]
+
+# Phrases that LOWER the score without rejecting outright.
+negative_signals = [
+  "unpaid",
+  "equity only",
+]
+
+# ------------------------------------------------------------------ rejects
+# HARD exclusions. Matching ANY pattern drops the listing from the digest.
+#
+# `match_scope` is one of:
+#   "full"               title + description (default)
+#   "title_and_lead_800" title + first 800 chars (avoids boilerplate matches)
+#   "title"              title only (for job-function patterns)
+#
+# `rule_exceptions` at the bottom can let a rule defer to another rule.
+#
+# Every rule needs at least one of `patterns` or `companies`. A rubric with no
+# rejects is refused at load time: it would let the whole market through.
+
+[[reject]]
+id = "R1"
+name = "example_weekend_work"
+why = "Replace with your own reason. This text is what the digest shows."
+match_scope = "full"
+patterns = [
+  "weekend",
+  "saturday and sunday",
+]
+
+[[reject]]
+id = "R2"
+name = "example_seniority_mismatch"
+why = "Title+lead scope avoids matching '5+ years' in boilerplate."
+match_scope = "title_and_lead_800"
+patterns = [
+  "senior",
+  "staff",
+  "principal",
+]
+
+[[reject]]
+id = "R3"
+name = "example_off_family"
+why = """
+For job FAMILIES that are not your target. Listings caught by this rule can be
+routed to a separate `idea` shelf instead of being deleted, so nothing is lost.
+"""
+match_scope = "title"
+patterns = [
+  "sales",
+  "recruiter",
+]
+
+[[reject]]
+id = "R4"
+name = "example_excluded_employer"
+why = """
+Matched on COMPANY NAME only. A job ad rarely names its own employer, so a
+title/description search cannot find it. Add names to `companies`.
+"""
+companies = [
+  "example corp",
+]
+
+# ------------------------------------------------------------------ routing
+# Rule id -> exception name defined in `[pay]`. Lets a listing survive a rule
+# when it clears a stronger signal (for example, stated pay above the floor).
+[reject_exceptions]
+# R9 = "pay_floor_met"
+
+# ---------------------------------------------------------------- pay floor
+[pay]
+floor_monthly_inr = 0            # 0 = no floor. Set your own minimum.
+reject_only_when_stated = true    # only reject when pay is actually stated
+flag_when_unknown = true          # surface listings with no pay as flagged
+
+# ------------------------------------------------------------------ tracks
+# `priority` orders the digest. `aspirational = true` marks a lane you are not
+# ready for yet: its listings are surfaced as "reach", never "apply now".
+
+[[tracks]]
+id = "T1"
+name = "primary"
+priority = 1
+aspirational = false
+patterns = [
+  "your",
+  "role",
+  "keywords",
+]
+
+[[tracks]]
+id = "T2"
+name = "stretch"
+priority = 2
+aspirational = true
+patterns = [
+  "advanced",
+  "keyword",
+  "examples",
+]
+
+# ------------------------------------------------------------------ weights
+[weights]
+balance = 1.0
+level = 1.0
+negative = -1.0
+remote_global = 3.0
+
+# --------------------------------------------------------------- locations
+[location]
+# Any string values you want the scorer to treat as a preferred region.
+preferred = [
+  "remote",
+]
+
+# ------------------------------------------------------------------ digest
+[digest]
+dedupe_rejected = true
+max_items = 40
+idea_shelf = true                # route off-family rejects to `idea`
+
+# ------------------------------------------------------------------ timing
+[timing]
+# The loader requires all five windows. Times are IST, 24h "HH:MM".
+ideal_ist      = ["09:00", "17:00"]
+acceptable_ist = ["08:00", "18:00"]
+night_ist      = ["22:00", "06:00"]
+odd_start_ist  = ["05:00", "07:00"]
+odd_end_ist    = ["19:00", "21:00"]
+odd_timing_action = "keep_and_label"
+
+# Phrases that anchor a posting to a specific timezone, so the classifier can
+# convert its stated hours into IST before judging them.
+[timing.timezone_anchors]
+ET  = ["eastern time", "est", "edt"]
+PT  = ["pacific time", "pst", "pdt"]
+GMT = ["greenwich mean time", "gmt", "bst"]
+
+[timing.flags]
+odd_hours = "listed outside the ideal window"
+night     = "starts or runs through the night"

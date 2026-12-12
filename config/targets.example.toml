@@ -1,0 +1,31 @@
+# Target boards — an example, not a recommendation.
+#
+# COPY THIS FILE to `config/targets.toml` and list the companies you want to
+# watch. The engine polls public ATS feeds only; nothing here scrapes a job
+# board or a site that forbids automated access.
+#
+# `ats` must be one of the adapters this repo ships (see src/huginn/ingest/ats.py):
+#   greenhouse | lever | ashby | workable | smartrecruiters
+#
+# Run tools/discover.py (if present) or simply try the endpoint by hand:
+#   https://api.lever.co/v0/postings/<slug>?mode=json
+#   https://boards-api.greenhouse.io/v1/boards/<slug>/jobs
+#   https://api.ashbyhq.com/posting-api/job-board/<slug>
+#
+# An `ats` value here has been VERIFIED to answer. Do not guess one: a wrong
+# slug silently returns "not on this ATS" and the board looks empty forever.
+
+[[company]]
+slug = "example-greenhouse"
+ats = "greenhouse"
+note = "replace with a company you want to watch"
+
+[[company]]
+slug = "example-lever"
+ats = "lever"
+note = "Lever publishes pay in `additional` on boards that opt in"
+
+[[company]]
+slug = "example-ashby"
+ats = "ashby"
+note = "Ashby exposes `compensation` on boards that opt in"

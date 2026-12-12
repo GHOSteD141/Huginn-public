@@ -1,0 +1,35 @@
+# local data — never committed
+data/
+*.db
+*.sqlite
+*.db-wal
+*.db-journal
+
+# the real rubric and watchlist are YOURS, not the repo's.
+# Copy the .example files, then edit. Never commit the filled-in versions.
+config/rubric.toml
+config/targets.toml
+
+# secrets / local config
+.env
+.env.*
+!.env.example
+config.local.*
+secrets/
+credentials.json
+token.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
